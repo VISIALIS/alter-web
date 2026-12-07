@@ -68,7 +68,7 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last updated: 6 December 2026</p>
+        <p class="last-updated">Last updated: 7 December 2026</p>
         <div class="language-switch">
             <a href="privacy.html">FR</a> | <span>EN</span> | <a href="privacy_es.html">ES</a>
         </div>
@@ -77,7 +77,7 @@
         <p>
             VISIALIS, SAS with share capital of €200,000, registered with the Paris Trade Register under number 478 885 122,<br>
             BUREAU 326, 59 rue de Ponthieu, 75008 Paris, France.<br>
-            Data protection and GDPR rights contact: <a href="mailto:contact@visialis.fr">contact@visialis.fr</a>.
+            Data protection and GDPR rights contact: <!--email_off--><a href="mailto:contact@visialis.fr">contact@visialis.fr</a><!--/email_off-->.
         </p>
 
         <h2>Scope and Current Local Mode</h2>
@@ -135,7 +135,7 @@
             A public blockchain address, transaction and on-chain data may be linked to a person and remain publicly accessible for an extended period. VISIALIS cannot modify or erase data already recorded on a blockchain.
         </p>
         <p>
-            CLI and MCP tools exposing the <code>transaction.prepare</code> prototype may append a public ERC-8021-format attribution marker to an unsigned payload; the proposal remains in draft status. Alter does not publish this marker itself. It becomes public only if the user has the payload signed by an external signer and then broadcasts the transaction. While the standard is not stabilised, the marker remains opt-in / voluntary. The Web application does not currently offer a workflow for preparing or publishing this marker.
+            Every transaction prepared with the CLI and MCP tools, or at the request of a remotely connected device, contains a public attribution marker in ERC-8021 format; the proposal remains in draft status. This marker shows that Alter was used, its version and the interface. It is added automatically and cannot be disabled in Alter. Alter does not publish this marker itself: it becomes public, permanently and linked to the user’s address, if the user signs the transaction with an external signer and then broadcasts it. The user remains free not to sign. Viewing an address or signing a message adds no marker.
         </p>
         <p>
             If and when an NFT licence is offered, entitlement verification may rely on on-chain data (token identifier, holder address, technical metadata for licence access). Such data is public once recorded. The NFT is an access token to a software licence; it confers neither yield nor protocol treasury governance.
@@ -164,7 +164,7 @@
 
         <h2>Individual Rights</h2>
         <p>
-            For data actually held by VISIALIS, including support requests and, where applicable, proofs needed for licence verification, individuals may request access, rectification, erasure, restriction, portability or object where these rights apply by contacting <a href="mailto:contact@visialis.fr">contact@visialis.fr</a>. They may also lodge a complaint with the French data protection authority, the <a href="https://www.cnil.fr/">CNIL</a>.
+            For data actually held by VISIALIS, including support requests and, where applicable, proofs needed for licence verification, individuals may request access, rectification, erasure, restriction, portability or object where these rights apply by contacting <!--email_off--><a href="mailto:contact@visialis.fr">contact@visialis.fr</a><!--/email_off-->. They may also lodge a complaint with the French data protection authority, the <a href="https://www.cnil.fr/">CNIL</a>.
         </p>
         <p>
             Data stored only on the device is under the user’s control. Requests concerning GitHub Pages logs, an RPC provider, an explorer or a wallet must be addressed to the relevant third party. Deleting local data cannot remove data already published on a blockchain.

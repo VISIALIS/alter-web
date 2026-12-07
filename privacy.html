@@ -68,7 +68,7 @@
 <body>
     <div class="container">
         <h1>Politique de confidentialité</h1>
-        <p class="last-updated">Dernière mise à jour : 6 décembre 2026</p>
+        <p class="last-updated">Dernière mise à jour : 7 décembre 2026</p>
         <div class="language-switch">
             <span>FR</span> | <a href="privacy_en.html">EN</a> | <a href="privacy_es.html">ES</a>
         </div>
@@ -77,12 +77,12 @@
         <p>
             VISIALIS, SAS au capital de 200&nbsp;000&nbsp;€, immatriculée au RCS de Paris sous le numéro 478&nbsp;885&nbsp;122,<br>
             BUREAU&nbsp;326, 59 rue de Ponthieu, 75008 Paris.<br>
-            Contact relatif aux données personnelles et exercice des droits RGPD : <a href="mailto:contact@visialis.fr">contact@visialis.fr</a>.
+            Contact relatif aux données personnelles et exercice des droits RGPD : <!--email_off--><a href="mailto:contact@visialis.fr">contact@visialis.fr</a><!--/email_off-->.
         </p>
 
         <h2>Périmètre et mode local actuel</h2>
         <p>
-            Alter fonctionne actuellement en mode local, sans compte utilisateur, sans endpoint RPC exploité par VISIALIS et sans endpoint MCP distant hébergé par VISIALIS. Le traitement des données d’analyse est réalisé principalement sur l’appareil. Les analyses, configurations et preuves de propriété restent sur l’appareil, sauf lorsqu’une fonction demandée par l’utilisateur nécessite une communication directe avec un service tiers décrit ci-dessous. Par défaut, VISIALIS n’assure pas d’hébergement métier des données d’usage.
+            Alter fonctionne actuellement en mode local, sans compte utilisateur, sans point d’accès RPC exploité par VISIALIS et sans point d’accès MCP distant hébergé par VISIALIS. Le traitement des données d’analyse est réalisé principalement sur l’appareil. Les analyses, configurations et preuves de propriété restent sur l’appareil, sauf lorsqu’une fonction demandée par l’utilisateur nécessite une communication directe avec un service tiers décrit ci-dessous. Par défaut, VISIALIS n’assure pas d’hébergement métier des données d’usage.
         </p>
         <p>
             Dans le flux local standard, les adresses EVM consultées, les paramètres JSON-RPC et les signatures wallet ne sont pas envoyés à VISIALIS. Alter ne détient aucune clé privée et ne demande jamais à l’utilisateur de lui communiquer une phrase de récupération. Les fournisseurs RPC tiers choisis par l’utilisateur peuvent toutefois voir l’adresse IP de connexion et les paramètres de la requête.
@@ -107,7 +107,7 @@
 
         <h2>Mode hébergé (futur / si activé)</h2>
         <p>
-            Si et lorsqu’un mode hébergé est activé (par exemple un endpoint MCP distant opéré par VISIALIS), une notice de confidentialité dédiée sera publiée avant l’exposition publique. Dans ce cadre : hébergement dans l’Union européenne ou, le cas échéant, transferts encadrés par des clauses contractuelles types (SCC) ; journalisation technique uniquement (horodatage, session anonymisée, outil, statut, latence, erreur) ; rétention des journaux techniques ≤&nbsp;30&nbsp;jours avec purge prouvée ; pas de payloads métier complets en clair dans les journaux. L’activation reste subordonnée à la porte RGPD documentée (DPIA, DPA sous-traitants, checklist interne).
+            Si et lorsqu’un mode hébergé est activé (par exemple un point d’accès MCP distant opéré par VISIALIS), une notice de confidentialité dédiée sera publiée avant l’exposition publique. Dans ce cadre : hébergement dans l’Union européenne ou, le cas échéant, transferts encadrés par des clauses contractuelles types (SCC) ; journalisation technique uniquement (horodatage, session anonymisée, outil, statut, latence, erreur) ; rétention des journaux techniques ≤&nbsp;30&nbsp;jours avec purge prouvée ; pas de payloads métier complets en clair dans les journaux. L’activation reste subordonnée à la porte RGPD documentée (DPIA, DPA sous-traitants, checklist interne).
         </p>
 
         <h2>Connexions réseau</h2>
@@ -115,7 +115,7 @@
             Alter aiguille directement les requêtes depuis l’appareil vers les services nécessaires à la fonction demandée. VISIALIS n’intercepte pas ces communications. Selon les fonctions utilisées, les destinataires peuvent être :
         </p>
         <ul>
-            <li>les endpoints RPC publics, privés ou auto-hébergés choisis ou configurés par l’utilisateur ;</li>
+            <li>les points d’accès RPC publics, privés ou auto-hébergés choisis ou configurés par l’utilisateur ;</li>
             <li>des services publics de métadonnées de chaînes, notamment ChainList, lors d’une recherche ou synchronisation de réseau ;</li>
             <li>des services de métadonnées de tokens RealT, notamment api.realtoken.network et son repli api.realtoken.community, lorsque l’application affiche les métadonnées d’un token RealT ;</li>
             <li>des API d’explorateurs compatibles Etherscan lorsque l’utilisateur configure une clé et active l’import d’historique ;</li>
@@ -127,7 +127,7 @@
             Ces tiers reçoivent nécessairement l’adresse IP de connexion et les données incluses dans la requête. Une requête RPC ou d’explorateur peut notamment révéler les adresses EVM interrogées, la méthode appelée, le réseau, l’identifiant technique d’Alter lorsque le navigateur l’autorise et, pour un explorateur, la clé API fournie par l’utilisateur.
         </p>
         <p>
-            L’utilisateur reste libre de remplacer ou retirer les endpoints proposés et d’utiliser ses propres fournisseurs. VISIALIS ne contrôle pas les politiques, durées de conservation ou lieux de traitement des fournisseurs choisis. Certains peuvent traiter les données hors de l’Espace économique européen. L’utilisateur doit consulter leur politique de confidentialité avant utilisation.
+            L’utilisateur reste libre de remplacer ou retirer les points d’accès proposés et d’utiliser ses propres fournisseurs. VISIALIS ne contrôle pas les politiques, durées de conservation ou lieux de traitement des fournisseurs choisis. Certains peuvent traiter les données hors de l’Espace économique européen. L’utilisateur doit consulter leur politique de confidentialité avant utilisation.
         </p>
 
         <h2>Données publiques on-chain, marqueur d’attribution et licence NFT</h2>
@@ -135,7 +135,7 @@
             Une adresse, une transaction et les données inscrites sur une blockchain publique peuvent être rapprochées d’une personne et demeurent consultables durablement. VISIALIS ne peut ni modifier ni effacer les données déjà inscrites sur une blockchain.
         </p>
         <p>
-            Les outils CLI et MCP qui exposent le prototype <code>transaction.prepare</code> peuvent ajouter à une charge utile non signée un marqueur public d’attribution au format ERC-8021, proposition encore au stade de brouillon. Alter ne publie pas lui-même ce marqueur. Il ne devient public que si l’utilisateur le fait signer par son signataire externe puis diffuse la transaction. Tant que le standard n’est pas stabilisé, le marqueur demeure opt-in / volontaire. L’application Web ne propose actuellement aucun parcours de préparation ou de publication de ce marqueur.
+            Toute transaction préparée avec les outils CLI et MCP, ou à la demande d’un appareil relié à distance, contient un marqueur public d’attribution au format ERC-8021, proposition encore au stade de brouillon. Ce marqueur indique l’usage d’Alter, sa version et l’interface utilisée. Il est ajouté automatiquement et ne peut pas être désactivé dans Alter. Alter ne publie pas lui-même ce marqueur : il devient public, de façon durable et associé à l’adresse de l’utilisateur, si celui-ci signe la transaction avec son signataire externe puis la diffuse. L’utilisateur reste libre de ne pas signer. Consulter une adresse ou signer un message n’ajoute aucun marqueur.
         </p>
         <p>
             Si et lorsqu’une licence NFT est proposée, la vérification d’entitlement peut reposer sur des données on-chain (identifiant de jeton, adresse détentrice, métadonnées techniques d’accès à la licence). Ces données sont publiques une fois inscrites. Le NFT constitue un jeton d’accès à une licence logicielle ; il ne confère pas de rendement ni de gouvernance de trésorerie de protocole.
@@ -148,7 +148,7 @@
 
         <h2>Stockage local et traceurs</h2>
         <p>
-            Alter utilise le stockage local de l’appareil pour assurer les fonctions demandées et mémoriser notamment la langue, l’onboarding, les notifications masquées, les réglages et endpoints RPC, les compteurs techniques, l’état d’import d’historique et, si l’utilisateur la renseigne, sa clé d’API d’explorateur. Des données de session, adresses, résultats ou preuves peuvent également rester localement selon l’interface utilisée.
+            Alter utilise le stockage local de l’appareil pour assurer les fonctions demandées et mémoriser notamment la langue, l’onboarding, les notifications masquées, les réglages et points d’accès RPC, les compteurs techniques, l’état d’import d’historique et, si l’utilisateur la renseigne, sa clé d’API d’explorateur. Des données de session, adresses, résultats ou preuves peuvent également rester localement selon l’interface utilisée.
         </p>
         <p>
             La clé d’API d’explorateur est stockée localement sans chiffrement et n’est envoyée qu’à l’API d’explorateur lors de la fonction correspondante. L’utilisateur doit employer une clé dédiée et peut la supprimer dans les réglages.
@@ -159,12 +159,12 @@
 
         <h2>Sécurité</h2>
         <p>
-            VISIALIS recommande d’utiliser uniquement des endpoints RPC, explorateurs et wallets de confiance, de ne jamais saisir de clé privée ou phrase de récupération dans Alter, et de vérifier les données affichées par le wallet avant toute signature. En cas de doute sur un service tiers, l’utilisateur doit le retirer de sa configuration.
+            VISIALIS recommande d’utiliser uniquement des points d’accès RPC, explorateurs et wallets de confiance, de ne jamais saisir de clé privée ou phrase de récupération dans Alter, et de vérifier les données affichées par le wallet avant toute signature. En cas de doute sur un service tiers, l’utilisateur doit le retirer de sa configuration.
         </p>
 
         <h2>Droits des personnes</h2>
         <p>
-            Pour les données effectivement détenues par VISIALIS, notamment les demandes de support et, le cas échéant, les preuves nécessaires à la vérification de licence, toute personne peut demander l’accès, la rectification, l’effacement, la limitation, la portabilité ou l’opposition lorsque ces droits sont applicables, en écrivant à <a href="mailto:contact@visialis.fr">contact@visialis.fr</a>. Elle peut également introduire une réclamation auprès de la <a href="https://www.cnil.fr/">CNIL</a>.
+            Pour les données effectivement détenues par VISIALIS, notamment les demandes de support et, le cas échéant, les preuves nécessaires à la vérification de licence, toute personne peut demander l’accès, la rectification, l’effacement, la limitation, la portabilité ou l’opposition lorsque ces droits sont applicables, en écrivant à <!--email_off--><a href="mailto:contact@visialis.fr">contact@visialis.fr</a><!--/email_off-->. Elle peut également introduire une réclamation auprès de la <a href="https://www.cnil.fr/">CNIL</a>.
         </p>
         <p>
             Les données conservées uniquement sur l’appareil sont sous le contrôle de l’utilisateur. Les demandes concernant les journaux de GitHub Pages, un fournisseur RPC, un explorateur ou un wallet doivent être adressées au tiers concerné. Un effacement local ne peut pas supprimer une donnée déjà publiée sur une blockchain.
@@ -172,7 +172,7 @@
 
         <h2>Évolutions du service et de la politique</h2>
         <p>
-            Cette politique est mise à jour lorsque les traitements ou le cadre légal évoluent. Si VISIALIS introduit un endpoint RPC, un endpoint MCP distant, un compte, un paiement, une licence NFT ou un autre mode hébergé, les nouveaux traitements, bases légales, durées, destinataires et droits seront documentés avant leur activation et portés à la connaissance de l’utilisateur, y compris via une notice dédiée lorsque le mode hébergé l’exige.
+            Cette politique est mise à jour lorsque les traitements ou le cadre légal évoluent. Si VISIALIS introduit un point d’accès RPC, un point d’accès MCP distant, un compte, un paiement, une licence NFT ou un autre mode hébergé, les nouveaux traitements, bases légales, durées, destinataires et droits seront documentés avant leur activation et portés à la connaissance de l’utilisateur, y compris via une notice dédiée lorsque le mode hébergé l’exige.
         </p>
     </div>
 </body>
